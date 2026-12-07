@@ -13,22 +13,10 @@
         <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-        <title>Let’s Talk in English</title>
-        <link>https://bct.comune.torino.it/eventi-attivita/lets-talk-in-english</link>
-        <description>Incontri di conversazione in lingua inglese - POSTI ESAURITI</description>
-        <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
         <title>Giardini di lettere sulle sponde del Mediterraneo</title>
         <link>https://bct.comune.torino.it/eventi-attivita/giardini-di-lettere-sulle-sponde-del-mediterraneo</link>
         <description>Mostra di calligrafie islamiche a cura di Coreis (Comunità Religiosa Islamica Italiana)</description>
         <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-        <title>&quot;Il ladro di neve&quot;</title>
-        <link>https://bct.comune.torino.it/eventi-attivita/il-ladro-di-neve-2</link>
-        <description>Letture per bambine e bambini a partire dai 3 anni di età</description>
-        <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
         <title>Burraco: Carte in compagnia</title>
@@ -67,16 +55,28 @@
         <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-        <title>Passeggiate virtuali. A spasso per cimiteri</title>
-        <link>https://bct.comune.torino.it/eventi-attivita/passeggiate-virtuali-a-spasso-per-cimiteri</link>
-        <description>La professoressa Rosalba Fano ci accompagna in un nuovo ciclo di passeggiate virtuali</description>
-        <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
         <title>Sportello Abitare</title>
         <link>https://bct.comune.torino.it/eventi-attivita/sportello-abitare</link>
         <description>Assistenza gratuita a cura del Gruppo Abele</description>
         <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+        <title>Thematic Conversations</title>
+        <link>https://bct.comune.torino.it/eventi-attivita/thematic-conversations-1</link>
+        <description>Conversazioni tematiche in lingua inglese</description>
+        <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+        <title>Vieni a giocare a burraco con noi!</title>
+        <link>https://bct.comune.torino.it/eventi-attivita/vieni-a-giocare-a-burraco-con-noi-1</link>
+        <description>Incontri settimanali di carte e socialità</description>
+        <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+        <title>Fatti di... carta</title>
+        <link>https://bct.comune.torino.it/eventi-attivita/fatti-di-carta-2</link>
+        <description>Laboratorio sull&#x27;arte di piegare la carta</description>
+        <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
     </item>
 </channel>
 </rss>
