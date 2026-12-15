@@ -31,12 +31,6 @@
         <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-        <title>&quot;Il ladro di neve&quot;</title>
-        <link>https://bct.comune.torino.it/eventi-attivita/il-ladro-di-neve-1</link>
-        <description>Letture per bambine e bambini a partire dai 3 anni di età</description>
-        <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
         <title>Ascoltar(si). Reading is Caring</title>
         <link>https://bct.comune.torino.it/eventi-attivita/ascoltarsi-reading-is-caring</link>
         <description>Gruppo di lettura in collaborazione con AIL - Associazione Italiana leucemie, linfomi e mieloma</description>
@@ -77,6 +71,12 @@
         <link>https://bct.comune.torino.it/eventi-attivita/lunedi-da-favola-dicembre-alla-levi</link>
         <description>Letture a tema natalizio per bambini e bambine dai 3 a 10 anni</description>
         <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+        <title>Matematica Help Desk</title>
+        <link>https://bct.comune.torino.it/eventi-attivita/matematica-help-desk-0</link>
+        <description>Sportello di aiuto per la matematica per studenti e studentesse della scuola secondaria di secondo grado</description>
+        <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
 </channel>
 </rss>
