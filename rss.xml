@@ -7,18 +7,6 @@
     <language>it-it</language>
 
     <item>
-        <title>Andrea Della Corte alla Biblioteca &quot;Della Corte&quot;</title>
-        <link>https://bct.comune.torino.it/eventi-attivita/andrea-della-corte-alla-biblioteca-della-corte</link>
-        <description>Mostra ed Eventi</description>
-        <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-        <title>Giardini di lettere sulle sponde del Mediterraneo</title>
-        <link>https://bct.comune.torino.it/eventi-attivita/giardini-di-lettere-sulle-sponde-del-mediterraneo</link>
-        <description>Mostra di calligrafie islamiche a cura di Coreis (Comunità Religiosa Islamica Italiana)</description>
-        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
         <title>Let’s Talk in English</title>
         <link>https://bct.comune.torino.it/eventi-attivita/lets-talk-in-english</link>
         <description>Incontri di conversazione in lingua inglese - POSTI ESAURITI</description>
@@ -43,18 +31,6 @@
         <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-        <title>Ad alta voce: “Una stanza tutta per sé ”</title>
-        <link>https://bct.comune.torino.it/eventi-attivita/ad-alta-voce-una-stanza-tutta-per-se</link>
-        <description>Gruppo di Lettura condotto da Michele D’Amico</description>
-        <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-        <title>Andrea Della Corte alla Biblioteca “Della Corte”</title>
-        <link>https://bct.comune.torino.it/eventi-attivita/andrea-della-corte-alla-biblioteca-della-corte-0</link>
-        <description>Incontro musicale di chiusura della mostra omonima</description>
-        <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
         <title>Conversare in francese</title>
         <link>https://bct.comune.torino.it/eventi-attivita/conversare-in-francese-3</link>
         <description>Incontri per chi ha conoscenze di base della lingua e desidera coltivarle</description>
@@ -67,16 +43,40 @@
         <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-        <title>English Conversation for Travellers – Level 2</title>
-        <link>https://bct.comune.torino.it/eventi-attivita/english-conversation-for-travellers-level-2</link>
-        <description>Il corso rappresenta la naturale continuazione del precedente &quot;Don&#x27;t panic, speak English!&quot;</description>
-        <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
         <title>English talks</title>
         <link>https://bct.comune.torino.it/eventi-attivita/english-talks-3</link>
         <description>Incontri di conversazione dedicati a chi possiede una buona conoscenza della lingua e vuole mantenerla.</description>
         <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+        <title>Laboratorio di uncinetto</title>
+        <link>https://bct.comune.torino.it/eventi-attivita/laboratorio-di-uncinetto-4</link>
+        <description>Per condividere le conoscenze di questa tecnica in un momento di relax.</description>
+        <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+        <title>Parliamo, leggiamo, scriviamo in Italiano</title>
+        <link>https://bct.comune.torino.it/eventi-attivita/parliamo-leggiamo-scriviamo-in-italiano-15</link>
+        <description>Per imparare o migliorare la conoscenza della lingua italiana</description>
+        <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+        <title>Penny Wirton. Scuola di Italiano in via Negarville</title>
+        <link>https://bct.comune.torino.it/eventi-attivita/penny-wirton-scuola-di-italiano-in-via-negarville-0</link>
+        <description>Corsi di Italiano individuali e gratuiti con i volontari dell&#x27;Associazione Penny Wirton Torino</description>
+        <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+        <title>Speak English (Livello 2)</title>
+        <link>https://bct.comune.torino.it/eventi-attivita/speak-english-livello-2</link>
+        <description>Incontri gratuiti rivolti a chi vuole migliorare la lingua inglese</description>
+        <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+        <title>Un aiuto per lo studio</title>
+        <link>https://bct.comune.torino.it/eventi-attivita/un-aiuto-per-lo-studio</link>
+        <description>Per la scuola primaria</description>
+        <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
     </item>
 </channel>
 </rss>
