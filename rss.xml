@@ -25,12 +25,6 @@
         <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-        <title>Leggere le Stelle</title>
-        <link>https://bct.comune.torino.it/eventi-attivita/leggere-le-stelle</link>
-        <description>Una domenica alla nuova Biblioteca Centrale tra esplorazione spaziale, libri e astri</description>
-        <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
         <title>C’est dingue… mais on bavarde encore!</title>
         <link>https://bct.comune.torino.it/eventi-attivita/cest-dingue-mais-on-bavarde-encore-2</link>
         <description>Conversazioni in lingua francese - livello intermedio e avanzato</description>
@@ -77,6 +71,12 @@
         <link>https://bct.comune.torino.it/eventi-attivita/corso-di-tedesco-intermedio-1</link>
         <description>Rivolto a chi possiede una conoscenza di base della lingua e vuole approfondirla.</description>
         <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+        <title>Cos&#x27;è la coscienza?</title>
+        <link>https://bct.comune.torino.it/eventi-attivita/cose-la-coscienza</link>
+        <description>Ciclo di incontri per approfondire cosa significa &quot;essere coscienti&quot;</description>
+        <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
 </channel>
 </rss>
